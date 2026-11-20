@@ -12,9 +12,12 @@ public class ProgressManager : MonoBehaviour
 
     void Start()
     {
-        progressBar.minValue = 0;
-        progressBar.maxValue = totalHazards;
-        progressBar.value = hazardsFound;
+        if (progressBar != null)
+        {
+            progressBar.minValue = 0;
+            progressBar.maxValue = totalHazards;
+            progressBar.value = hazardsFound;
+        }
 
         UpdateProgressText();
     }
