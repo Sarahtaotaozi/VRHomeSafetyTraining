@@ -176,6 +176,7 @@ public class KitchenHazard : MonoBehaviour
             textRect.anchorMin = Vector2.zero; textRect.anchorMax = Vector2.one; textRect.offsetMin = new Vector2(20f, 15f); textRect.offsetMax = new Vector2(-20f, -15f);
             message = textObject.GetComponent<TextMeshProUGUI>();
             message.fontSize = 28f; message.enableWordWrapping = true; message.color = Color.white;
+            messagePanel.AddComponent<HazardAdviceOverlay>();
         }
         messagePanel.SetActive(true);
         message.text = text;
