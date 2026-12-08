@@ -145,15 +145,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8239965599649921236, guid: d471dfce0feaa564c95a9edabfcd6c5c, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 8239965599649921236, guid: d471dfce0feaa564c95a9edabfcd6c5c, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 8239965599649921236, guid: d471dfce0feaa564c95a9edabfcd6c5c, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 8239965599649921236, guid: d471dfce0feaa564c95a9edabfcd6c5c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -184,6 +184,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8239965599649921239, guid: d471dfce0feaa564c95a9edabfcd6c5c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 144288886}
+    - targetCorrespondingSourceObject: {fileID: 8239965599649921239, guid: d471dfce0feaa564c95a9edabfcd6c5c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 144288890}
   m_SourcePrefab: {fileID: 100100000, guid: d471dfce0feaa564c95a9edabfcd6c5c, type: 3}
 --- !u!1 &144288885 stripped
 GameObject:
@@ -202,9 +205,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a1bb4b934264d9b9a0a42bce1df7c21, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KitchenHazard
-  hazardType: 0
+  hazardType: 4
   progressManager: {fileID: 1244912116}
   kitchenSceneName: KitchenSafety
+  knifeRenderer: {fileID: 0}
+  knifeHighlightMaterial: {fileID: 0}
+  knifeAudioSource: {fileID: 0}
+  knifeWarningClip: {fileID: 0}
+  ovenAudioSource: {fileID: 0}
+  ovenWarningClip: {fileID: 0}
+  stoveAudioSource: {fileID: 0}
+  stoveWarningClip: {fileID: 0}
+  refrigeratorAudioSource: {fileID: 0}
+  refrigeratorWarningClip: {fileID: 0}
+  sinkAudioSource: {fileID: 0}
+  sinkWarningClip: {fileID: 0}
+  flammableAudioSource: {fileID: 144288890}
+  flammableWarningClip: {fileID: 8300000, guid: f2f37cadb76464c13b4b9c475943660b, type: 3}
 --- !u!54 &144288887
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -253,6 +270,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!82 &144288890
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 144288885}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &252460650
 GameObject:
   m_ObjectHideFlags: 0
@@ -387,6 +501,117 @@ MonoBehaviour:
   hazardType: 1
   progressManager: {fileID: 1244912116}
   kitchenSceneName: KitchenSafety
+  knifeRenderer: {fileID: 0}
+  knifeHighlightMaterial: {fileID: 0}
+  knifeAudioSource: {fileID: 0}
+  knifeWarningClip: {fileID: 0}
+  ovenAudioSource: {fileID: 686536618}
+  ovenWarningClip: {fileID: 8300000, guid: b224f1e896423463fa6db11fb9c32311, type: 3}
+  stoveAudioSource: {fileID: 0}
+  stoveWarningClip: {fileID: 0}
+  refrigeratorAudioSource: {fileID: 0}
+  refrigeratorWarningClip: {fileID: 0}
+  sinkAudioSource: {fileID: 0}
+  sinkWarningClip: {fileID: 0}
+  flammableAudioSource: {fileID: 0}
+  flammableWarningClip: {fileID: 0}
+--- !u!82 &686536618
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 686536603}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &727553747
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -452,6 +677,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5533515249835135370, guid: 0c56182c0ff0fe248af083de6433b128, type: 3}
       insertIndex: -1
       addedObject: {fileID: 727553749}
+    - targetCorrespondingSourceObject: {fileID: 5533515249835135370, guid: 0c56182c0ff0fe248af083de6433b128, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 727553752}
   m_SourcePrefab: {fileID: 100100000, guid: 0c56182c0ff0fe248af083de6433b128, type: 3}
 --- !u!1 &727553748 stripped
 GameObject:
@@ -470,9 +698,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a1bb4b934264d9b9a0a42bce1df7c21, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KitchenHazard
-  hazardType: 1
+  hazardType: 5
   progressManager: {fileID: 1244912116}
   kitchenSceneName: KitchenSafety
+  knifeRenderer: {fileID: 727553753}
+  knifeHighlightMaterial: {fileID: 2100000, guid: f3100566b364c43188f27ce1d26e0ce7, type: 2}
+  knifeAudioSource: {fileID: 727553752}
+  knifeWarningClip: {fileID: 8300000, guid: a0c7965a3acfb46f191b761f62591ee3, type: 3}
+  ovenAudioSource: {fileID: 0}
+  ovenWarningClip: {fileID: 0}
+  stoveAudioSource: {fileID: 0}
+  stoveWarningClip: {fileID: 0}
+  refrigeratorAudioSource: {fileID: 0}
+  refrigeratorWarningClip: {fileID: 0}
+  sinkAudioSource: {fileID: 0}
+  sinkWarningClip: {fileID: 0}
+  flammableAudioSource: {fileID: 0}
+  flammableWarningClip: {fileID: 0}
 --- !u!54 &727553750
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -521,6 +763,108 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.25122333, y: 0.030142665, z: 0.016068611}
   m_Center: {x: -0.016852852, y: -0.0062510073, z: 0}
+--- !u!82 &727553752
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727553748}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!23 &727553753 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 6325871639499042911, guid: 0c56182c0ff0fe248af083de6433b128, type: 3}
+  m_PrefabInstance: {fileID: 727553747}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &794357843
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -978,6 +1322,20 @@ MonoBehaviour:
   hazardType: 3
   progressManager: {fileID: 1244912116}
   kitchenSceneName: KitchenSafety
+  knifeRenderer: {fileID: 0}
+  knifeHighlightMaterial: {fileID: 0}
+  knifeAudioSource: {fileID: 0}
+  knifeWarningClip: {fileID: 0}
+  ovenAudioSource: {fileID: 0}
+  ovenWarningClip: {fileID: 0}
+  stoveAudioSource: {fileID: 0}
+  stoveWarningClip: {fileID: 0}
+  refrigeratorAudioSource: {fileID: 0}
+  refrigeratorWarningClip: {fileID: 0}
+  sinkAudioSource: {fileID: 1540690577}
+  sinkWarningClip: {fileID: 8300000, guid: 109112c36d2614c9a98c4613941c60d4, type: 3}
+  flammableAudioSource: {fileID: 0}
+  flammableWarningClip: {fileID: 0}
 --- !u!54 &1540690572
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1026,6 +1384,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.079241715, y: 0.18399203, z: 0.14280371}
   m_Center: {x: -0.000000048428774, y: 0.05237521, z: 0.07140183}
+--- !u!82 &1540690577
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1540690567}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1559179382 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3605637815853255085, guid: 452921da7fe17904da8c1d34c235dee4, type: 3}
@@ -1094,6 +1549,117 @@ MonoBehaviour:
   hazardType: 0
   progressManager: {fileID: 1244912116}
   kitchenSceneName: KitchenSafety
+  knifeRenderer: {fileID: 0}
+  knifeHighlightMaterial: {fileID: 0}
+  knifeAudioSource: {fileID: 0}
+  knifeWarningClip: {fileID: 0}
+  ovenAudioSource: {fileID: 0}
+  ovenWarningClip: {fileID: 0}
+  stoveAudioSource: {fileID: 1559179393}
+  stoveWarningClip: {fileID: 8300000, guid: 1980cba0c37ce456082bc284bfeb5d21, type: 3}
+  refrigeratorAudioSource: {fileID: 0}
+  refrigeratorWarningClip: {fileID: 0}
+  sinkAudioSource: {fileID: 0}
+  sinkWarningClip: {fileID: 0}
+  flammableAudioSource: {fileID: 0}
+  flammableWarningClip: {fileID: 0}
+--- !u!82 &1559179393
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1559179382}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1569174524 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7334539273898789907, guid: b9f258a086096d24aa7861fa20deed65, type: 3}
@@ -1141,6 +1707,117 @@ MonoBehaviour:
   hazardType: 2
   progressManager: {fileID: 1244912116}
   kitchenSceneName: KitchenSafety
+  knifeRenderer: {fileID: 0}
+  knifeHighlightMaterial: {fileID: 0}
+  knifeAudioSource: {fileID: 0}
+  knifeWarningClip: {fileID: 0}
+  ovenAudioSource: {fileID: 0}
+  ovenWarningClip: {fileID: 0}
+  stoveAudioSource: {fileID: 0}
+  stoveWarningClip: {fileID: 0}
+  refrigeratorAudioSource: {fileID: 1569174539}
+  refrigeratorWarningClip: {fileID: 8300000, guid: 02ce27d5494a84385a58378431f77c26, type: 3}
+  sinkAudioSource: {fileID: 0}
+  sinkWarningClip: {fileID: 0}
+  flammableAudioSource: {fileID: 0}
+  flammableWarningClip: {fileID: 0}
+--- !u!82 &1569174539
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1569174524}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &1582253593
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10398,6 +11075,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7334539273898789907, guid: b9f258a086096d24aa7861fa20deed65, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1569174532}
+    - targetCorrespondingSourceObject: {fileID: 7334539273898789907, guid: b9f258a086096d24aa7861fa20deed65, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1569174539}
     - targetCorrespondingSourceObject: {fileID: 1073981064842182943, guid: b9f258a086096d24aa7861fa20deed65, type: 3}
       insertIndex: -1
       addedObject: {fileID: 322517813124944123}
@@ -10749,6 +11429,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6748149662637936420, guid: 452921da7fe17904da8c1d34c235dee4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 686536611}
+    - targetCorrespondingSourceObject: {fileID: 6748149662637936420, guid: 452921da7fe17904da8c1d34c235dee4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 686536618}
     - targetCorrespondingSourceObject: {fileID: 3605637815853255085, guid: 452921da7fe17904da8c1d34c235dee4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1559179384}
@@ -10758,6 +11441,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3605637815853255085, guid: 452921da7fe17904da8c1d34c235dee4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1559179389}
+    - targetCorrespondingSourceObject: {fileID: 3605637815853255085, guid: 452921da7fe17904da8c1d34c235dee4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1559179393}
   m_SourcePrefab: {fileID: 100100000, guid: 452921da7fe17904da8c1d34c235dee4, type: 3}
 --- !u!4 &3012144881557347387 stripped
 Transform:
@@ -28032,6 +28718,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8271192985601375727, guid: 1a83256f7767c2c46a1371969648490c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1540690571}
+    - targetCorrespondingSourceObject: {fileID: 8271192985601375727, guid: 1a83256f7767c2c46a1371969648490c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1540690577}
   m_SourcePrefab: {fileID: 100100000, guid: 1a83256f7767c2c46a1371969648490c, type: 3}
 --- !u!4 &8825424867011712055 stripped
 Transform:
