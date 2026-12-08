@@ -16856,7 +16856,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5625758152520470437, guid: fd057e8599fa145bbb654c01d8e28156, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 7.105
+      value: 6.2
       objectReference: {fileID: 0}
     - target: {fileID: 5625758152520470437, guid: fd057e8599fa145bbb654c01d8e28156, type: 3}
       propertyPath: m_LocalPosition.z
@@ -17004,6 +17004,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4496303374363009965, guid: fd057e8599fa145bbb654c01d8e28156, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2113029271}
+    - targetCorrespondingSourceObject: {fileID: 6675681785930965159, guid: fd057e8599fa145bbb654c01d8e28156, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2018041694}
+    - targetCorrespondingSourceObject: {fileID: 6675681785930965159, guid: fd057e8599fa145bbb654c01d8e28156, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2018041695}
     - targetCorrespondingSourceObject: {fileID: 969961305071906334, guid: fd057e8599fa145bbb654c01d8e28156, type: 3}
       insertIndex: -1
       addedObject: {fileID: 893611017}
@@ -17020,6 +17026,65 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 893611018}
   m_SourcePrefab: {fileID: 100100000, guid: fd057e8599fa145bbb654c01d8e28156, type: 3}
+--- !u!54 &2018041694
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2018041696}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 2
+--- !u!114 &2018041695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2018041696}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f1e1c6a5c274d2a9a56a7a1c8f4b630, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::VaseHazard
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_UseDynamicAttach: 1
+  m_TrackScale: 0
+  m_ThrowOnDetach: 0
+  livingRoomSceneName: HomeSafety
+  tableCenter: {x: 8.984, y: 1.2096462, z: -6.175}
+  tableCenterTolerance: 0.3
+  tableHeightTolerance: 0.06
+  progressManager: {fileID: 2007659316}
+  safetyTipPanel: {fileID: 1751055546}
+  titleText: {fileID: 1509985213}
+  bodyText: {fileID: 748457378}
+--- !u!1 &2018041696 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6675681785930965159, guid: fd057e8599fa145bbb654c01d8e28156, type: 3}
+  m_PrefabInstance: {fileID: 2018041693}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2018379304
 GameObject:
   m_ObjectHideFlags: 0

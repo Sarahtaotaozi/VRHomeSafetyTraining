@@ -407,9 +407,10 @@ public class KitchenHazard : MonoBehaviour
         if (progressManager != null)
             progressManager.HazardCompleted();
 
-        ShowMessage(
-            "Hazard resolved.\n\n" + GetInstructions()
-        );
+        if (progressManager != null && progressManager.IsCompletionMenuVisible)
+            HideMessage();
+        else
+            ShowMessage("Hazard resolved.\n\n" + GetInstructions());
     }
 
     private string GetInstructions()

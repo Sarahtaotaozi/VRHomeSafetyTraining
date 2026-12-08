@@ -10,6 +10,8 @@ public class ProgressManager : MonoBehaviour
     public int totalHazards = 5;
     private int hazardsFound = 0;
 
+    public bool IsCompletionMenuVisible { get; private set; }
+
     void Start()
     {
         if (progressBar != null)
@@ -24,14 +26,15 @@ public class ProgressManager : MonoBehaviour
 
     public void HazardCompleted()
     {
-        if (hazardsFound < totalHazards)
-        {
-            hazardsFound++;
-        }
+        if (hazardsFound >= totalHazards)
+            return;
 
+        hazardsFound++;
         UpdateProgressText();
-
         Debug.Log("Hazards Found: " + hazardsFound + "/" + totalHazards);
+
+        if (hazardsFound == totalHazards)
+            IsCompletionMenuVisible = LevelSelectionMenu.ShowLevelComplete(gameObject.scene.name, hazardsFound);
     }
 
     private void UpdateProgressText()
